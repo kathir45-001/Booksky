@@ -1,0 +1,122 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+#heading{
+    background-color:  rgb(245, 78, 106);
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 10px 10px 0px 0px;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 50px;
+    padding: 15px;
+}
+
+#bookcontainer{
+    width: 20%;
+    background-color: black;
+    color: white;
+    margin-top: 40px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-left: 40px;
+    border-radius: 10px;
+    padding: 10px;
+    display:inline-block;
+    vertical-align: top;
+}
+
+#popup{
+    margin-top: 40px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-left: 40px;
+    display: inline-block;
+}
+
+#title{
+    color: rgb(245, 78, 106);
+}
+
+#deleteitem{
+    background-color: rgb(245, 78, 106);
+    width: 60px;
+    margin-top:10px;
+}
+
+#add{
+    background-color:  rgb(245, 78, 106);
+    border-radius: 100%;
+    width: 50px;
+    height: 50px;
+    bottom:30px;
+    right:30px;
+    position:fixed;
+}
+
+#Add{
+    background-color: rgb(245, 78, 106);
+    border-radius: 3px;
+    z-index: 2;
+    position:absolute;
+    top:20%;
+    left: 40%;
+    width: 20%;
+    height: 25%;
+    padding: 10px;
+    display:none;
+}
+
+.color{
+    background-color: black;
+    color:white;
+}
+
+input{
+    background-color: transparent;
+    color:black;
+    border-style: groove;
+    border-bottom: solid black 2px;
+    width: 90%;
+}
+
+input::placeholder{
+    color:black;
+}
+
+textarea{
+    background-color: transparent;
+    color:black;
+    border-style: groove;
+    border-bottom: solid black 2px;
+    width: 90%;
+}
+
+textarea::placeholder{
+    color: black;
+}
+
+input:focus{
+    outline: none;
+}
+
+#des{
+    padding-top: 0px;
+    padding-left: 0px;
+    padding-right: 20px;
+    height: 30%;
+}
+
+#overlay{
+    background-color: black;
+    height:100%;
+    width:100%;
+    opacity: 0.8;
+    display: none;
+    z-index: 1;
+    position: absolute;
+    top:0px;
+    margin: 0px;
+}

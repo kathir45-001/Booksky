@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Booksky</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body style="font-family:'Courier New', Courier, monospace">
+        <div id="heading">
+          <h1>Booksky</h1>
+        </div>
+        <div id="popup">
+            <div id="bookcontainer">
+                <h2 id="title">Rich Dad Poor Dad</h2>
+                <h4>Robert</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, atque, illum, non labore sit aspernatur voluptate nihil libero velit tempore fugiat modi magnam? Aliquid earum aperiam id libero incidunt placeat.</p>
+                <button id="deleteitem" onclick="remove(event)">Delete</button><br>
+            </div>
+        </div>
+        <button id="add" onclick="addition()"><b>+</b></button>
+        <div id="overlay"></div>
+        <div id="Add">
+            <h3>Add book</h3>
+            <form>
+              <input  id="booktitle" placeholder="Book Title" style="color:aquamarine;"><br><br>
+              <input  id="Author" placeholder="Book Author"><br><br>
+              <textarea id="Shortdes" placeholder="Short Description..." id="des"></textarea>
+              <button class="color" id="newbook">ADD</button>
+              <button class="color" id="cancel" onclick="back(event)">CANCEL</button>
+              </form>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
